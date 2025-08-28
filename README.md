@@ -158,13 +158,6 @@ pred = pipe.predict(new_df)
 ```
 
 
-## ⚠️ Limitations & Next Steps
-
-- Data coverage may be **location‑specific**; generalization requires retraining on local data.
-- **Amenities and proximity** features (schools, transit, hospitals) can further improve accuracy.
-- Consider **cross‑validation** and **hyperparameter tuning** for robust estimates.
-- Add **time‑aware splits** if data spans multiple years (to avoid leakage).
-
 
 ## 🧾 License & Credits
 
